@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Italo Marini • DevOps Portfolio</title>
+  <meta name="description" content="Portfolio of Italo Marini — Junior DevOps Engineer specializing in Kubernetes, GitOps, and cloud-native security." />
+  <meta name="theme-color" content="#0ea5e9" />
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- IMPORTANT: relative path so it works on the IC canister -->
+  <link rel="stylesheet" href="./styles.css" />
+
+  <!-- Optional: show hidden .reveal content if JS is off -->
+  <noscript>
+    <style>.reveal{opacity:1!important;transform:none!important}</style>
+  </noscript>
+</head>
+<body>
+  <!-- ========== Header / Nav (no CV link) ========== -->
+  <header>
+    <nav class="container nav" aria-label="Primary">
+      <div class="brand"><span class="dot" aria-hidden="true"></span> <span>Italo&nbsp;Marini</span></div>
+      <div class="links" role="menubar">
+        <a role="menuitem" href="#about">About</a>
+        <a role="menuitem" href="#experience">Experience</a>
+        <a role="menuitem" href="#projects">Projects</a>
+        <a role="menuitem" href="#hobbies">Hobbies</a>
+        <a role="menuitem" href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ========== Hero / About ========== -->
+  <section id="about" class="hero container">
+    <p class="eyebrow">Junior DevOps Engineer • Pretoria, South Africa</p>
+    <h1 class="title">Hi, I’m <span class="accent">Italo</span> — I build GitOps pipelines and secure, observable Kubernetes platforms.</h1>
+    <p class="intro">Hands-on with ArgoCD, Bitbucket Pipelines, Terraform, Ansible, and RKE2. Passionate about DevSecOps: I’ve implemented supply-chain signing with cosign, runtime security with NeuVector, and HIPAA/NIST hardening. I love reducing toil with automation and making platforms safer and faster.</p>
+    <div class="cta">
+      <a class="btn-primary" href="#projects">See my work</a>
+      <a class="btn-ghost" href="mailto:taroitalo@protonmail.com?subject=Hello%20Italo">Email me</a>
+    </div>
+    <div class="kpis">
+      <div class="kpi">CKA • CKAD • Security+ • BTL1</div>
+      <div class="kpi">GitOps • DevSecOps • Observability</div>
+      <div class="kpi">English • Spanish • Italian • Afrikaans</div>
+    </div>
+  </section>
+
+  <!-- ========== Experience ========== -->
+  <section id="experience">
+    <style>
+      /* --- Timeline layout fix --- */
+      #experience .timeline { position: relative; padding-left: 2.75rem; }
+      #experience .timeline::before { content:""; position:absolute; left:1rem; top:0; bottom:0; width:2px; background:#93c5fd; }
+      #experience .timeline .item { position:relative; margin:0 0 1.75rem 0; }
+      #experience .timeline .item::before { content:""; position:absolute; left:-1.7rem; top:.35rem; width:12px; height:12px; border-radius:50%; background:#2563eb; transform:translateX(-50%); box-shadow:0 0 0 3px #e5f0ff; }
+      #experience ul.clean { list-style:disc outside; padding-left:1.5rem; margin:0; }
+      #experience ul.clean li { margin:.5rem 0; }
+      #experience ul.clean li::marker { color:#2563eb; }
+    </style>
+
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Experience</p>
+          <h2>What I’ve been working on</h2>
+        </div>
+        <a class="btn-ghost" href="https://github.com/italo115" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+
+      <div class="grid two">
+        <div class="card reveal">
+          <div class="timeline">
+            <div class="item">
+              <h3>Junior DevOps Engineer • Gap Infrastructure Corporation</h3>
+              <div class="meta">Feb 2024 – Present · Pretoria, South Africa</div>
+              <ul class="clean">
+                <li>Automated environment provisioning with Terraform + Ansible, reducing deployment time by <strong>60%</strong>.</li>
+                <li>Implemented GitOps with ArgoCD; used ApplicationSets + Kyverno for ephemeral PR environments.</li>
+                <li>Managed production on Kubernetes (RKE2) via Rancher; Longhorn for storage; Velero for DR.</li>
+                <li>Secured supply chain with <strong>cosign</strong>; policies with Kyverno; runtime security with NeuVector for HIPAA/NIST.</li>
+                <li>Built observability with Prometheus + SigNoz (ClickHouse, OpenTelemetry) across apps and ingress.</li>
+                <li>Optimized Docker images, cutting CI/CD compute costs by <strong>35%</strong>.</li>
+                <li>Co-developed a deployment API enabling AI code reviews and package-vulnerability checks.</li>
+                <li>Mentored interns on Kubernetes, Helm, ArgoCD, and Bitbucket Pipelines.</li>
+              </ul>
+            </div>
+
+            <div class="item">
+              <h3>DevOps Intern • Gap Infrastructure Corporation</h3>
+              <div class="meta">Nov 2023 – Feb 2024 · Pretoria, South Africa</div>
+              <ul class="clean">
+                <li>Built Bitbucket CI/CD pipelines for Java and NestJS; integrated SonarQube quality gates.</li>
+                <li>Containerized legacy Java services; configured Nginx reverse proxy.</li>
+                <li>Authored Kubernetes manifests and Helm charts; assisted in ArgoCD GitOps POC.</li>
+                <li>Troubleshot build/deploy issues, leading to promotion to Junior DevOps.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal" style="display:grid; gap:1rem; align-content:start;">
+          <div class="card">
+            <h3 class="subhead">Core Stack</h3>
+            <div class="tags">
+              <span class="pill">Kubernetes (RKE2) • Rancher</span>
+              <span class="pill">ArgoCD • Helm • Kustomize</span>
+              <span class="pill">Terraform • Ansible</span>
+              <span class="pill">Kyverno • NeuVector • cosign</span>
+              <span class="pill">Velero • Longhorn</span>
+              <span class="pill">Prometheus • SigNoz • OpenTelemetry</span>
+              <span class="pill">Bitbucket Pipelines • Git</span>
+              <span class="pill">Nginx • Traefik</span>
+              <span class="pill">Java • NestJS • YAML</span>
+            </div>
+          </div>
+          <div class="card">
+            <h3 class="subhead">Education & Certifications</h3>
+            <p>B.Sc. Informatics — UNISA</p>
+            <div class="tags">
+              <span class="pill">CompTIA Security+ (SY0-701)</span>
+              <span class="pill">Blue Team Level 1 (BTL1)</span>
+              <span class="pill">CKA</span>
+              <span class="pill">CKAD</span>
+              <span class="pill">Six Sigma Black Belt</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Projects ========== -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Selected Projects</p>
+          <h2>Things I’m proud of</h2>
+        </div>
+        <div class="ext-links">
+          <a class="btn-ghost" href="https://www.italomarini.dev" target="_blank" rel="noopener">Website ↗</a>
+          <a class="btn-ghost" href="https://github.com/italo115" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+
+      <div class="grid three">
+        <article class="card project reveal">
+          <div>
+            <h3>GitOps Platform on RKE2</h3>
+            <p>Production-grade Kubernetes cluster managed with Rancher, ArgoCD, and Helm/Kustomize. DR with Velero; storage via Longhorn.</p>
+            <div class="tags"><span class="pill">RKE2</span><span class="pill">ArgoCD</span><span class="pill">Velero</span><span class="pill">Longhorn</span></div>
+          </div>
+          <div><a class="btn-ghost" href="#contact">Discuss →</a></div>
+        </article>
+
+        <article class="card project reveal">
+          <div>
+            <h3>Signed Supply Chain</h3>
+            <p>cosign-signed Docker images with Kyverno policy enforcement and NeuVector runtime protection to meet HIPAA & NIST controls.</p>
+            <div class="tags"><span class="pill">cosign</span><span class="pill">Kyverno</span><span class="pill">NeuVector</span></div>
+          </div>
+          <div><a class="btn-ghost" href="#contact">Discuss →</a></div>
+        </article>
+
+        <article class="card project reveal">
+          <div>
+            <h3>Observability with SigNoz</h3>
+            <p>Unified metrics, logs and traces using Prometheus, OpenTelemetry, and SigNoz with Nginx ingress insights.</p>
+            <div class="tags"><span class="pill">Prometheus</span><span class="pill">OpenTelemetry</span><span class="pill">SigNoz</span></div>
+          </div>
+          <div><a class="btn-ghost" href="#contact">Discuss →</a></div>
+        </article>
+      </div>
+
+      <!-- Static GitHub repo list -->
+      <div class="grid three repo-list">
+        <article class="card project reveal">
+          <div>
+            <h3>BitTorrent-Java-Project</h3>
+            <p>No description available.</p>
+            <div class="tags"><span class="pill">Java</span><span class="pill">★ 0</span></div>
+          </div>
+          <div><a class="btn-ghost" href="https://github.com/italo115/BitTorrent-Java-Project" target="_blank">View →</a></div>
+        </article>
+        <article class="card project reveal">
+          <div>
+            <h3>JedisServerProject</h3>
+            <p>No description available.</p>
+            <div class="tags"><span class="pill">Java</span><span class="pill">★ 0</span></div>
+          </div>
+          <div><a class="btn-ghost" href="https://github.com/italo115/JedisServerProject" target="_blank">View →</a></div>
+        </article>
+        <article class="card project reveal">
+          <div>
+            <h3>HttpServer</h3>
+            <p>No description available.</p>
+            <div class="tags"><span class="pill">Java</span><span class="pill">★ 0</span></div>
+          </div>
+          <div><a class="btn-ghost" href="https://github.com/italo115/HttpServer" target="_blank">View →</a></div>
+        </article>
+        <article class="card project reveal">
+          <div>
+            <h3>FiniteStateAutomaton_Image_Processor</h3>
+            <p>No description available.</p>
+            <div class="tags"><span class="pill">Java</span><span class="pill">★ 0</span></div>
+          </div>
+          <div><a class="btn-ghost" href="https://github.com/italo115/FiniteStateAutomaton_Image_Processor" target="_blank">View →</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Hobbies ========== -->
+  <section id="hobbies">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Off the clock</p>
+          <h2>Brazilian Jiu-Jitsu</h2>
+        </div>
+        <span class="pill">Blue Belt</span>
+      </div>
+
+      <div class="hobby-wrap">
+        <div class="hobby-img reveal">
+          <!-- Put jits.png next to index.html or in /public. If next to index.html, keep the relative path: -->
+          <img src="./jits.png" alt="Italo competing in a Brazilian Jiu-Jitsu tournament (blue belt)">
+        </div>
+        <div class="card reveal">
+          <h3 style="margin-top:0">Why I love it</h3>
+          <p>BJJ keeps me humble, focused, and adaptable. It’s iterative problem-solving under pressure—very similar to production incidents! Training sharpens my decision-making and teamwork.</p>
+          <ul class="clean">
+            <li>Blue belt competitor with regular tournament participation.</li>
+            <li>Focus areas: guard passing, pressure control, and submission chains.</li>
+            <li>Carryover to work: resilience, composure, and continuous improvement.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Contact ========== -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Get in touch</p>
+          <h2>Let’s build something</h2>
+        </div>
+      </div>
+
+      <div class="contact">
+        <div class="card contact-card reveal">
+          <div><strong>Email:</strong> <a class="copy" href="mailto:taroitalo@protonmail.com">taroitalo@protonmail.com</a></div>
+          <div><strong>Location:</strong> Pretoria, Gauteng, South Africa</div>
+          <div class="ext-links">
+            <a class="btn-ghost" href="https://github.com/italo115" target="_blank" rel="noopener" aria-label="GitHub">GitHub ↗</a>
+            <a class="btn-ghost" href="https://www.italomarini.dev" target="_blank" rel="noopener" aria-label="Website">italomarini.dev ↗</a>
+          </div>
+        </div>
+
+        <div class="card reveal">
+          <form onsubmit="mailtoCompose(event)">
+            <label for="name">Name</label><br>
+            <input id="name" name="name" required>
+            <label for="email">Email</label><br>
+            <input id="email" name="email" type="email" required>
+            <label for="msg">Message</label><br>
+            <textarea id="msg" name="msg" rows="5" required></textarea>
+            <button class="btn-primary" type="submit">Send</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">© <span id="year"></span> Italo Marini · Built with HTML, CSS & JS · Accent color via <code>--accent</code></div>
+  </footer>
+
+  <!-- IMPORTANT: load as module so Vite bundles it; keep relative path -->
+  <script type="module" src="./scripts.js"></script>
+</body>
+</html>
